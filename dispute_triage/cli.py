@@ -34,9 +34,12 @@ def _compare(left: Path, right: Path) -> int:
     before_f1 = before["report"]["macro_f1"]
     after_f1 = after["report"]["macro_f1"]
 
-    print(f"{before['classifier']:<34}macro F1 {before_f1:.3f}")
-    print(f"{after['classifier']:<34}macro F1 {after_f1:.3f}")
-    print(f"{'delta':<34}         {after_f1 - before_f1:+.3f}\n")
+    # Classifier names are long enough to overrun a fixed column, so the width
+    # comes from the data rather than a guess.
+    width = max(len(before["classifier"]), len(after["classifier"]), 12) + 2
+    print(f"{before['classifier']:<{width}}macro F1 {before_f1:.3f}")
+    print(f"{after['classifier']:<{width}}macro F1 {after_f1:.3f}")
+    print(f"{'delta':<{width}}         {after_f1 - before_f1:+.3f}\n")
 
     before_by_id = {p["id"]: p["predicted"] for p in before["predictions"]}
     after_by_id = {p["id"]: p["predicted"] for p in after["predictions"]}

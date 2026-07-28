@@ -7,34 +7,73 @@ Calling a model is the easy half. This is about the other half: a labelled set,
 per-class precision and recall, versioned prompts scored against each other,
 and a regression gate that fails CI when quality drops.
 
-## The honest state of it
+## Results
 
-| | |
-|---|---|
-| Harness, metrics, dataset, regression gate | Built and tested — 29 tests |
-| Keyword baseline | **Measured**: macro F1 0.440, accuracy 0.400 |
-| Bedrock classifier | **Implemented, not yet scored** |
+All three scored on the same 90 cases. Claude Haiku 4.5 on Bedrock,
+temperature 0.
 
-The model runs were deliberately not completed. A first attempt tripped Bedrock
-throttling partway through, and the run was then stopped to avoid further
-spend. So this repo reports **no LLM accuracy figures**, because none have been
-produced on the full set. The estimator puts a complete 90-case sweep at about
-$0.03; the reason to leave it unrun is discipline about what gets claimed, not
-cost.
+| Classifier | Accuracy | Macro F1 | Unparseable | Off-format |
+|---|---|---|---|---|
+| keyword baseline | 0.400 | 0.440 | 0 | — |
+| Haiku, prompt v1 | 0.911 | 0.918 | 6 | **90 / 90** |
+| Haiku, prompt v2 | **1.000** | **1.000** | 0 | 0 |
 
-Everything needed to produce those numbers is here:
+**A perfect score is a statement about the dataset, not the system.** v2 solving
+all 90 means this benchmark is saturated for this model: it can no longer
+distinguish a good prompt from a better one, and any further "improvement"
+would be unmeasurable. The correct response is harder cases, not a victory lap.
+That is the honest read and it is why the number is presented with this
+caveat attached rather than as a headline.
 
-```bash
-python -m dispute_triage.cli --classifier bedrock --prompt v2 \
-    --save results/bedrock-haiku-v2.json
-```
-
-## What the baseline already tells you
+What the comparison *does* legitimately show:
 
 ```
-accuracy    0.400  (36/90)
-macro F1    0.440
+$ python -m dispute_triage.cli --compare results/bedrock-haiku-v1.json \
+                                         results/bedrock-haiku-v2.json
+v1     macro F1 0.918
+v2     macro F1 1.000
+delta           +0.082
 
+8 case(s) changed:
+  d036  item_not_received  ->  not_as_described
+  d079  None  ->  other
+  d080  not_as_described  ->  other
+  d081  None  ->  other
+  ...
+```
+
+Six of the eight were `None` under v1 — the model answering unparseably rather
+than wrongly. Nearly all of them are `other`, the category that requires
+deciding something is *not* one of the specific ones. Prompt v2 spells out that
+boundary explicitly and the failures disappear. That is a real, located
+finding: the aggregate moved 0.082, and the diff says exactly which cases and
+why.
+
+### The format problem, which the accuracy number hides
+
+Prompt v1 scores 0.918 and is still unusable. Every single one of its 90
+responses violated the output format:
+
+```
+**item_not_received**
+
+The customer paid for headphones, has
+```
+
+Correct answer, wrapped in markdown, followed by an explanation the token cap
+truncated mid-sentence. It parses — the harness takes the first line and strips
+emphasis — but a prompt whose output is 100% off-format is one small change
+away from output the parser cannot recover, and the accuracy figure alone would
+never tell you. v2's instruction to reply with the category and nothing else
+takes that from 90/90 violations to 0.
+
+This is the reason `off-format` is tracked separately from correctness. "Right
+answer, wrong shape" and "wrong answer" are different problems with different
+fixes.
+
+### What the keyword baseline is for
+
+```
 class                      n    prec     rec      f1
 item_not_received         18   1.000   0.278   0.435
 not_as_described          18   0.833   0.278   0.417
@@ -44,13 +83,11 @@ refund_not_processed      15   0.750   0.200   0.316
 other                     12   0.188   1.000   0.316
 ```
 
-The shape matters more than the number. Precision is high and recall is low
-almost everywhere, and `other` is the mirror image — recall 1.000, precision
-0.188. That is a bag of keywords doing the only thing it can: matching when a
-give-away phrase is present and dumping everything else into `other`.
-
-It is also the point of having a baseline. A model scoring 0.75 sounds
-unimpressive in isolation and looks rather different against 0.44.
+High precision, low recall almost everywhere, with `other` inverted — recall
+1.000, precision 0.188. A bag of keywords matching give-away phrases and
+dumping everything else into `other`. 0.440 is the bar the model had to clear,
+and it is why 0.918 for a terse prompt is worth something rather than being an
+unanchored number.
 
 ## Why a keyword baseline exists at all
 
@@ -94,6 +131,12 @@ so they encode one reading of the category boundaries. Real dispute text is
 messier, multilingual, and often contains several complaints at once. These
 numbers are a development signal, not a production estimate.
 
+And the set is now **saturated**: prompt v2 gets all 90, so it cannot measure
+any further improvement. The next useful work on this project is not a better
+prompt — it is harder cases. Multi-complaint disputes, non-native phrasing,
+deliberate misdirection, and the boundary between `unauthorised` and
+buyer's-remorse are all places this set is currently too generous.
+
 ## Design decisions worth defending
 
 **Metrics are implemented, not imported.** scikit-learn would do this in three
@@ -135,6 +178,13 @@ against that case, and a partial run still produces a readable and visibly
 incomplete report. The client also uses adaptive retry mode, which rate-limits
 client-side instead of retrying into the same wall, and the default concurrency
 dropped from 4 to 2.
+
+**Bedrock throttles harder than boto3's retries handle.** Even at one worker,
+two or three calls in a 90-case sweep still failed after adaptive retry — and
+because a run with any failures refuses to be saved, that blocked the whole
+thing. There is now a second pass that re-runs only the failed cases, serially,
+with growing pauses (2s, 5s, 15s). It costs nothing when the first pass is
+clean, and it took the sweep from 6 errors to 0.
 
 **Cheap per call is not cheap per afternoon.** Evaluations are paid-API loops
 and the bill arrives after the experimenting. Runs now estimate their cost up

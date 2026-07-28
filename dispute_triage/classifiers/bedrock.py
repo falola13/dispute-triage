@@ -73,4 +73,5 @@ class BedrockClassifier:
             predicted=Label.parse(raw),
             raw=raw,
             latency_ms=elapsed_ms,
+            format_violation=not Label.is_clean(raw),
         )

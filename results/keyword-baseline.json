@@ -1,12 +1,13 @@
 {
   "classifier": "keyword-baseline",
-  "generated_at": "2026-07-28T17:44:43.677569+00:00",
+  "generated_at": "2026-07-28T18:08:34.953681+00:00",
   "dataset_size": 90,
   "report": {
     "total": 90,
     "correct": 36,
     "accuracy": 0.4,
     "unparseable": 0,
+    "format_violations": 0,
     "errored": 0,
     "macro_f1": 0.44015382659547425,
     "per_class": [

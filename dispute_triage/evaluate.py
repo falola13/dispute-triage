@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import concurrent.futures
 import json
+import time
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -19,6 +20,7 @@ def run(
     classifier: Classifier,
     disputes: list[Dispute],
     workers: int = 4,
+    retry_delays: tuple[float, ...] = (2.0, 5.0, 15.0),
 ) -> tuple[Report, list[Prediction]]:
     """Classifies every dispute, then scores the lot.
 
@@ -50,6 +52,24 @@ def run(
     else:
         with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
             predictions = list(pool.map(attempt, disputes))
+
+    # Second pass, deliberately slow and serial.
+    #
+    # boto3's adaptive retries handle a burst, but a sustained sweep against a
+    # low per-account limit still leaves a few casualties — even at one worker.
+    # Rather than fail the run over two cases out of ninety, the stragglers get
+    # another go with a pause between them. Cheap: it only ever re-runs what
+    # actually failed.
+    by_id = {d.id: d for d in disputes}
+    for index, prediction in enumerate(predictions):
+        if prediction.error is None:
+            continue
+        for delay in retry_delays:
+            time.sleep(delay)
+            retried = attempt(by_id[prediction.dispute_id])
+            predictions[index] = retried
+            if retried.error is None:
+                break
 
     return evaluate(truth(disputes), predictions), predictions
 

@@ -37,6 +37,13 @@ class Report:
     accuracy: float
     unparseable: int
     """Responses that were not a valid label. Counted as wrong, never dropped."""
+    format_violations: int
+    """Answers that were correct-ish but not the bare label the prompt asked for.
+
+    Does not affect accuracy — the answer was recovered — but it is the metric
+    that separates a prompt which merely gets the right answer from one that is
+    safe to put behind a parser.
+    """
     errored: int
     """Calls that never completed. Excluded from scoring, reported loudly.
 
@@ -104,6 +111,7 @@ def evaluate(
     correct = 0
     unparseable = 0
     errored = 0
+    format_violations = 0
     true_positives: Counter[str] = Counter()
     predicted_counts: Counter[str] = Counter()
     support: Counter[str] = Counter()
@@ -119,6 +127,8 @@ def evaluate(
             continue
 
         support[actual.value] += 1
+        if prediction.format_violation:
+            format_violations += 1
 
         if prediction.predicted is None:
             unparseable += 1
@@ -160,6 +170,7 @@ def evaluate(
         correct=correct,
         accuracy=_divide(correct, total),
         unparseable=unparseable,
+        format_violations=format_violations,
         errored=errored,
         macro_f1=macro_f1,
         per_class=per_class,
@@ -181,6 +192,8 @@ def format_report(report: Report) -> str:
         f"accuracy    {report.accuracy:.3f}  ({report.correct}/{report.total})",
         f"macro F1    {report.macro_f1:.3f}",
         f"unparseable {report.unparseable}",
+        f"off-format  {report.format_violations}  "
+        "(answer recovered, but not the bare label)",
     ]
     if report.errored:
         lines.append(

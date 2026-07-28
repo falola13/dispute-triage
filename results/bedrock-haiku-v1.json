@@ -1,0 +1,578 @@
+{
+  "classifier": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:v1",
+  "generated_at": "2026-07-28T18:36:19.713428+00:00",
+  "dataset_size": 90,
+  "report": {
+    "total": 90,
+    "correct": 82,
+    "accuracy": 0.9111111111111111,
+    "unparseable": 6,
+    "format_violations": 90,
+    "errored": 0,
+    "macro_f1": 0.917608785255844,
+    "per_class": [
+      {
+        "label": "item_not_received",
+        "support": 18,
+        "predicted": 19,
+        "true_positives": 18,
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1": 0.972972972972973
+      },
+      {
+        "label": "not_as_described",
+        "support": 18,
+        "predicted": 18,
+        "true_positives": 17,
+        "precision": 0.9444444444444444,
+        "recall": 0.9444444444444444,
+        "f1": 0.9444444444444444
+      },
+      {
+        "label": "unauthorised",
+        "support": 15,
+        "predicted": 15,
+        "true_positives": 15,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "duplicate_charge",
+        "support": 12,
+        "predicted": 12,
+        "true_positives": 12,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "refund_not_processed",
+        "support": 15,
+        "predicted": 15,
+        "true_positives": 15,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": "other",
+        "support": 12,
+        "predicted": 5,
+        "true_positives": 5,
+        "precision": 1.0,
+        "recall": 0.4166666666666667,
+        "f1": 0.5882352941176471
+      }
+    ],
+    "confusion": {
+      "item_not_received": {
+        "item_not_received": 18,
+        "not_as_described": 0,
+        "unauthorised": 0,
+        "duplicate_charge": 0,
+        "refund_not_processed": 0,
+        "other": 0,
+        "unparseable": 0
+      },
+      "not_as_described": {
+        "item_not_received": 1,
+        "not_as_described": 17,
+        "unauthorised": 0,
+        "duplicate_charge": 0,
+        "refund_not_processed": 0,
+        "other": 0,
+        "unparseable": 0
+      },
+      "unauthorised": {
+        "item_not_received": 0,
+        "not_as_described": 0,
+        "unauthorised": 15,
+        "duplicate_charge": 0,
+        "refund_not_processed": 0,
+        "other": 0,
+        "unparseable": 0
+      },
+      "duplicate_charge": {
+        "item_not_received": 0,
+        "not_as_described": 0,
+        "unauthorised": 0,
+        "duplicate_charge": 12,
+        "refund_not_processed": 0,
+        "other": 0,
+        "unparseable": 0
+      },
+      "refund_not_processed": {
+        "item_not_received": 0,
+        "not_as_described": 0,
+        "unauthorised": 0,
+        "duplicate_charge": 0,
+        "refund_not_processed": 15,
+        "other": 0,
+        "unparseable": 0
+      },
+      "other": {
+        "item_not_received": 0,
+        "not_as_described": 1,
+        "unauthorised": 0,
+        "duplicate_charge": 0,
+        "refund_not_processed": 0,
+        "other": 5,
+        "unparseable": 6
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "d001",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer paid for headphones, has"
+    },
+    {
+      "id": "d002",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThis dispute clearly indicates the customer has not"
+    },
+    {
+      "id": "d003",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThis dispute clearly indicates the customer did not"
+    },
+    {
+      "id": "d004",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer explicitly states that the item never"
+    },
+    {
+      "id": "d005",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThis dispute clearly falls into the item_"
+    },
+    {
+      "id": "d006",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer purchased a laptop stand two months"
+    },
+    {
+      "id": "d007",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer received a tracking number for a"
+    },
+    {
+      "id": "d008",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer states \"Nothing came,\" indicating"
+    },
+    {
+      "id": "d009",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer paid for next-day delivery"
+    },
+    {
+      "id": "d010",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer has not received their item despite"
+    },
+    {
+      "id": "d011",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer did not receive part of their"
+    },
+    {
+      "id": "d012",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer was charged but the order remains"
+    },
+    {
+      "id": "d013",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer explicitly states they never received the"
+    },
+    {
+      "id": "d014",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer claims they were home all week"
+    },
+    {
+      "id": "d015",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer states \"No delivery\" an"
+    },
+    {
+      "id": "d016",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer reports that their item has been"
+    },
+    {
+      "id": "d017",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer paid for a digital product ("
+    },
+    {
+      "id": "d018",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer paid for an order but has"
+    },
+    {
+      "id": "d019",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received the item, but it"
+    },
+    {
+      "id": "d020",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe item was advertised as \"new"
+    },
+    {
+      "id": "d021",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received an item, but it"
+    },
+    {
+      "id": "d022",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe item was received but arrived in a"
+    },
+    {
+      "id": "d023",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received an item that doesn't"
+    },
+    {
+      "id": "d024",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received the item, but it"
+    },
+    {
+      "id": "d025",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received an item that functions but"
+    },
+    {
+      "id": "d026",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThis dispute involves receiving a completely different item"
+    },
+    {
+      "id": "d027",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received an item that does not"
+    },
+    {
+      "id": "d028",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received an item, but it"
+    },
+    {
+      "id": "d029",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received the item but it was"
+    },
+    {
+      "id": "d030",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe item was advertised with a specific"
+    },
+    {
+      "id": "d031",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer's primary concern is that the"
+    },
+    {
+      "id": "d032",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received an item that does not"
+    },
+    {
+      "id": "d033",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe goods were received, but their condition"
+    },
+    {
+      "id": "d034",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received an item, but it"
+    },
+    {
+      "id": "d035",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer received an item, but it"
+    },
+    {
+      "id": "d036",
+      "predicted": "item_not_received",
+      "raw": "**item_not_received**\n\nThe customer received an order, but it"
+    },
+    {
+      "id": "d037",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute should be classified as \"unauthorised\" because"
+    },
+    {
+      "id": "d038",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute clearly indicates that the cardholder did not"
+    },
+    {
+      "id": "d039",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute should be classified as \"unauthorised\" because"
+    },
+    {
+      "id": "d040",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute involves fraudulent purchases made by someone who gaine"
+    },
+    {
+      "id": "d041",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute clearly indicates that the customer did not authorize the"
+    },
+    {
+      "id": "d042",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute should be classified as \"unauthorised\" because"
+    },
+    {
+      "id": "d043",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute describes a fraudulent charge, which falls under"
+    },
+    {
+      "id": "d044",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute involves charges the customer doesn't recognize from an"
+    },
+    {
+      "id": "d045",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute involves fraudulent use of the card without the"
+    },
+    {
+      "id": "d046",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute indicates the customer did not authorize the renewal charge"
+    },
+    {
+      "id": "d047",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute clearly indicates the customer did not authorize the transaction"
+    },
+    {
+      "id": "d048",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute should be classified as \"unauthorised\" because"
+    },
+    {
+      "id": "d049",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute involves unauthorized transactions made on a compromised account"
+    },
+    {
+      "id": "d050",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute should be classified as \"unauthorised\" because"
+    },
+    {
+      "id": "d051",
+      "predicted": "unauthorised",
+      "raw": "**unauthorised**\n\nThis dispute should be classified as \"unauthorised\" because"
+    },
+    {
+      "id": "d052",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**"
+    },
+    {
+      "id": "d053",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThis dispute clearly describes two identical charges for the same"
+    },
+    {
+      "id": "d054",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThe customer was charged twice due to a technical error"
+    },
+    {
+      "id": "d055",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThis dispute clearly describes two identical charges from the same"
+    },
+    {
+      "id": "d056",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThis dispute clearly indicates the same transaction appears twice on"
+    },
+    {
+      "id": "d057",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThe customer was billed twice for a single one"
+    },
+    {
+      "id": "d058",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThe customer was charged twice for the same transaction\u2014"
+    },
+    {
+      "id": "d059",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThis dispute clearly indicates the customer has been charged twice"
+    },
+    {
+      "id": "d060",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThis dispute clearly indicates the customer was charged multiple times"
+    },
+    {
+      "id": "d061",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThis dispute clearly describes the same transaction being charged twice"
+    },
+    {
+      "id": "d062",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThe customer explicitly states there is a duplicate transaction for"
+    },
+    {
+      "id": "d063",
+      "predicted": "duplicate_charge",
+      "raw": "**duplicate_charge**\n\nThis dispute clearly indicates the customer was charged twice for"
+    },
+    {
+      "id": "d064",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThis dispute indicates that a refun"
+    },
+    {
+      "id": "d065",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThe customer returned the item, it"
+    },
+    {
+      "id": "d066",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThe customer has confirmed a refun"
+    },
+    {
+      "id": "d067",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThe customer received confirmation that a ref"
+    },
+    {
+      "id": "d068",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThis dispute clearly indicates that a ref"
+    },
+    {
+      "id": "d069",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThis dispute indicates the customer cancelled within"
+    },
+    {
+      "id": "d070",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThis dispute involves a cancelled order where"
+    },
+    {
+      "id": "d071",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThe customer has confirmation of a ref"
+    },
+    {
+      "id": "d072",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThe customer returned the item (wrong"
+    },
+    {
+      "id": "d073",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThis dispute indicates that a refun"
+    },
+    {
+      "id": "d074",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThis dispute indicates that a refun"
+    },
+    {
+      "id": "d075",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThe customer returned an item, the"
+    },
+    {
+      "id": "d076",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThe customer is reporting that funds hel"
+    },
+    {
+      "id": "d077",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThis dispute indicates that while the merchant"
+    },
+    {
+      "id": "d078",
+      "predicted": "refund_not_processed",
+      "raw": "**refund_not_processed**\n\nThis dispute indicates that a refun"
+    },
+    {
+      "id": "d079",
+      "predicted": null,
+      "raw": "**Category: other**\n\nThis dispute doesn't fit the standard payment dispute categories"
+    },
+    {
+      "id": "d080",
+      "predicted": "not_as_described",
+      "raw": "**not_as_described**\n\nThe customer was charged for shipping under terms"
+    },
+    {
+      "id": "d081",
+      "predicted": null,
+      "raw": "**Category: other**\n\nThis is not a payment dispute. The customer is"
+    },
+    {
+      "id": "d082",
+      "predicted": null,
+      "raw": "**Category: other**\n\nThis dispute does not fit into the standard payment dispute"
+    },
+    {
+      "id": "d083",
+      "predicted": null,
+      "raw": "**Category: other**\n\nThis message is not actually a dispute about a payment"
+    },
+    {
+      "id": "d084",
+      "predicted": "other",
+      "raw": "**other**\n\nThis dispute relates to currency conversion fees applied by the customer's"
+    },
+    {
+      "id": "d085",
+      "predicted": null,
+      "raw": "**Category: other**\n\nThis dispute does not fit the standard payment dispute categories"
+    },
+    {
+      "id": "d086",
+      "predicted": "other",
+      "raw": "**other**\n\nThis dispute doesn't fit the standard categories. The customer is"
+    },
+    {
+      "id": "d087",
+      "predicted": "other",
+      "raw": "**other**\n\nThis is not a dispute about a payment issue. The customer"
+    },
+    {
+      "id": "d088",
+      "predicted": null,
+      "raw": "**Category: other**\n\nThis is not a payment dispute. The customer is"
+    },
+    {
+      "id": "d089",
+      "predicted": "other",
+      "raw": "**other**\n\nThis dispute doesn't fit the standard payment dispute categories. The"
+    },
+    {
+      "id": "d090",
+      "predicted": "other",
+      "raw": "**other**\n\nThis dispute doesn't fit the standard categories. The customer receive"
+    }
+  ]
+}
