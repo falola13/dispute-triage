@@ -39,7 +39,7 @@ def disputes() -> list[Dispute]:
 
 def test_one_failure_does_not_discard_the_run():
     """The whole point: completed work survives a failing case."""
-    report, predictions = run(ExplodingClassifier({"b"}), disputes(), workers=1)
+    report, predictions = run(ExplodingClassifier({"b"}), disputes(), workers=1, retry_delays=())
 
     assert len(predictions) == 3
     assert report.errored == 1
@@ -55,7 +55,7 @@ def test_failed_calls_are_excluded_not_scored_as_wrong():
     Scoring it as wrong would make a throttled run look like a worse prompt,
     which is exactly the wrong conclusion to hand someone.
     """
-    report, _ = run(ExplodingClassifier({"a", "b", "c"}), disputes(), workers=1)
+    report, _ = run(ExplodingClassifier({"a", "b", "c"}), disputes(), workers=1, retry_delays=())
 
     assert report.errored == 3
     assert report.total == 0
@@ -77,10 +77,46 @@ def test_error_is_distinct_from_unparseable():
 
 
 def test_errors_survive_concurrency():
-    report, predictions = run(ExplodingClassifier({"b"}), disputes(), workers=3)
+    report, predictions = run(ExplodingClassifier({"b"}), disputes(), workers=3, retry_delays=())
 
     assert report.errored == 1
     assert {p.dispute_id for p in predictions} == {"a", "b", "c"}
+
+
+def test_retry_pass_reruns_only_failures():
+    """And proves the retry actually happens, without sleeping to find out."""
+    attempts: list[str] = []
+
+    class FlakyOnce:
+        name = "flaky"
+
+        def classify(self, dispute: Dispute) -> Prediction:
+            attempts.append(dispute.id)
+            # Fails the first time it sees "b", succeeds on the retry.
+            if dispute.id == "b" and attempts.count("b") == 1:
+                raise RuntimeError("ThrottlingException")
+            return Prediction(dispute.id, dispute.label, raw=dispute.label.value)
+
+    report, _ = run(FlakyOnce(), disputes(), workers=1, retry_delays=(0.0,))
+
+    assert report.errored == 0
+    assert report.total == 3
+    # Only the failed case was retried — a, b, c, then b again.
+    assert attempts == ["a", "b", "c", "b"]
+
+
+def test_default_retry_delays_are_not_used_in_tests():
+    """Guards the suite's own runtime.
+
+    The retry pass sleeps for real. When it was first added the default
+    delays applied in tests too and the suite went from 0.1s to over two
+    minutes in CI. Every test here passes retry_delays explicitly; this
+    asserts the default is the slow one so nobody 'simplifies' it away.
+    """
+    import inspect
+
+    default = inspect.signature(run).parameters["retry_delays"].default
+    assert sum(default) > 5, "the production default should be genuinely slow"
 
 
 @pytest.mark.parametrize(
