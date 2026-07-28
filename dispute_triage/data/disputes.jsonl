@@ -1,0 +1,90 @@
+{"id": "d001", "label": "item_not_received", "text": "Paid for the headphones on the 3rd, tracking hasn't updated since it left the warehouse. Nothing has turned up.", "note": ""}
+{"id": "d002", "label": "item_not_received", "text": "It's been three weeks. No parcel, no delivery attempt, seller has stopped replying to my messages.", "note": ""}
+{"id": "d003", "label": "item_not_received", "text": "Order says delivered but there is nothing at my door and nobody in the building signed for it.", "note": "marked delivered but absent - still absence"}
+{"id": "d004", "label": "item_not_received", "text": "I would like my money back please, the item never arrived.", "note": "hard: refund language but cause is non-delivery"}
+{"id": "d005", "label": "item_not_received", "text": "Seller says it shipped. Courier says they never received it. Either way I have nothing.", "note": ""}
+{"id": "d006", "label": "item_not_received", "text": "Bought a laptop stand two months ago. Still waiting for it.", "note": ""}
+{"id": "d007", "label": "item_not_received", "text": "The tracking number the seller gave me belongs to a completely different address in another state.", "note": ""}
+{"id": "d008", "label": "item_not_received", "text": "Nothing came. I've emailed four times.", "note": ""}
+{"id": "d009", "label": "item_not_received", "text": "Paid extra for next day delivery, that was nine days ago and I still have no package.", "note": "hard: shipping-cost mention but core issue is non-delivery"}
+{"id": "d010", "label": "item_not_received", "text": "The seller keeps saying it's on the way but there has been no movement on tracking for a fortnight.", "note": ""}
+{"id": "d011", "label": "item_not_received", "text": "My order was split into two shipments and the second one never showed up.", "note": "partial delivery"}
+{"id": "d012", "label": "item_not_received", "text": "Charged on the 12th, order still shows as processing, nothing dispatched.", "note": ""}
+{"id": "d013", "label": "item_not_received", "text": "I never got the goods and now the listing has been taken down.", "note": ""}
+{"id": "d014", "label": "item_not_received", "text": "Package was returned to sender apparently, but I was home all week and nobody knocked.", "note": ""}
+{"id": "d015", "label": "item_not_received", "text": "No delivery. Seller is now telling me to claim from the courier myself which I don't think is right.", "note": ""}
+{"id": "d016", "label": "item_not_received", "text": "Item shows as out for delivery for the past eleven days.", "note": ""}
+{"id": "d017", "label": "item_not_received", "text": "I paid for a digital licence key and never received the email with the key in it.", "note": "digital goods, still non-delivery"}
+{"id": "d018", "label": "item_not_received", "text": "Order 88213 - nothing received, seller unresponsive since payment cleared.", "note": ""}
+{"id": "d019", "label": "not_as_described", "text": "The jacket arrived but it's a completely different colour from the listing photos.", "note": ""}
+{"id": "d020", "label": "not_as_described", "text": "Listed as new, arrived clearly used with scratches on the back panel.", "note": ""}
+{"id": "d021", "label": "not_as_described", "text": "This is a counterfeit. The stitching and the serial number don't match a genuine one.", "note": ""}
+{"id": "d022", "label": "not_as_described", "text": "Screen was cracked when I opened the box.", "note": ""}
+{"id": "d023", "label": "not_as_described", "text": "Ordered a size 42, they sent a 38, and now they want me to pay return shipping.", "note": "hard: shipping cost complaint attached"}
+{"id": "d024", "label": "not_as_described", "text": "The advert said 500GB storage. The device has 128GB.", "note": ""}
+{"id": "d025", "label": "not_as_described", "text": "It arrived and it works but it is not the model I ordered, they sent last year's version.", "note": ""}
+{"id": "d026", "label": "not_as_described", "text": "Wrong item entirely. I ordered a keyboard and received a phone case.", "note": ""}
+{"id": "d027", "label": "not_as_described", "text": "The fabric is nothing like the description, it's plastic not leather.", "note": ""}
+{"id": "d028", "label": "not_as_described", "text": "Item is damaged and I want a refund for it.", "note": "hard: refund sought but no refund was agreed"}
+{"id": "d029", "label": "not_as_described", "text": "Half the parts were missing from the kit so it can't be assembled.", "note": "incomplete rather than absent"}
+{"id": "d030", "label": "not_as_described", "text": "Described as waterproof. It is not waterproof.", "note": ""}
+{"id": "d031", "label": "not_as_described", "text": "Arrived late AND it's the wrong colour, but honestly it's the colour I care about.", "note": "hard: two complaints, buyer disambiguates"}
+{"id": "d032", "label": "not_as_described", "text": "The product photos were of a completely different item, this is a cheap knockoff.", "note": ""}
+{"id": "d033", "label": "not_as_described", "text": "Expiry date on the goods had already passed when they arrived.", "note": ""}
+{"id": "d034", "label": "not_as_described", "text": "Bought a 2TB drive, it reports 64GB and fails when you write more than that. It's fake.", "note": ""}
+{"id": "d035", "label": "not_as_described", "text": "The dimensions are wrong, it doesn't fit the space the listing said it would.", "note": ""}
+{"id": "d036", "label": "not_as_described", "text": "Received someone else's order. Different name on the invoice inside.", "note": ""}
+{"id": "d037", "label": "unauthorised", "text": "There is a charge on my card for 340 that I did not make.", "note": ""}
+{"id": "d038", "label": "unauthorised", "text": "My card was stolen last Tuesday and this is one of the transactions from it.", "note": ""}
+{"id": "d039", "label": "unauthorised", "text": "I don't recognise this payment at all and I have never used this merchant.", "note": ""}
+{"id": "d040", "label": "unauthorised", "text": "Someone got into my account and made purchases. I've changed my password since.", "note": "hard: mentions account access but the dispute is the charge"}
+{"id": "d041", "label": "unauthorised", "text": "This was not authorised by me. I was abroad when it was made.", "note": ""}
+{"id": "d042", "label": "unauthorised", "text": "My son used my card without asking. I did not approve this.", "note": "hard: family use, still unauthorised by cardholder"}
+{"id": "d043", "label": "unauthorised", "text": "Fraudulent charge. Please reverse it and block the merchant.", "note": ""}
+{"id": "d044", "label": "unauthorised", "text": "I have never heard of this company and there are three charges from them this month.", "note": "hard: multiple charges but not a duplicate of one purchase"}
+{"id": "d045", "label": "unauthorised", "text": "Card was cloned at a petrol station and this went through the same day.", "note": ""}
+{"id": "d046", "label": "unauthorised", "text": "I cancelled this subscription in January and never agreed to a renewal.", "note": "hard: could read as refund, but the charge itself is disputed"}
+{"id": "d047", "label": "unauthorised", "text": "Didn't authorise this. Never ordered anything from them.", "note": ""}
+{"id": "d048", "label": "unauthorised", "text": "There's a transaction on my statement I definitely did not make, my card has been in my wallet all week.", "note": ""}
+{"id": "d049", "label": "unauthorised", "text": "My account was compromised and whoever it was bought gift cards with my balance.", "note": ""}
+{"id": "d050", "label": "unauthorised", "text": "I never made this payment. Please investigate.", "note": ""}
+{"id": "d051", "label": "unauthorised", "text": "Charge appeared while my phone was being repaired and out of my possession.", "note": ""}
+{"id": "d052", "label": "duplicate_charge", "text": "I've been charged twice for the same order.", "note": ""}
+{"id": "d053", "label": "duplicate_charge", "text": "Two identical charges of 89.99 on the same day, I only bought one.", "note": ""}
+{"id": "d054", "label": "duplicate_charge", "text": "The payment page errored so I clicked pay again, and now both went through.", "note": ""}
+{"id": "d055", "label": "duplicate_charge", "text": "Double charged. Same amount, same merchant, four minutes apart.", "note": ""}
+{"id": "d056", "label": "duplicate_charge", "text": "My statement shows the same transaction listed twice.", "note": ""}
+{"id": "d057", "label": "duplicate_charge", "text": "Billed for this order in March and again in April, it was a one-off purchase.", "note": ""}
+{"id": "d058", "label": "duplicate_charge", "text": "I paid by card and the seller also took it from my wallet balance, so it came out twice.", "note": "hard: two payment methods"}
+{"id": "d059", "label": "duplicate_charge", "text": "There are two of the same charge and I want one of them reversed.", "note": ""}
+{"id": "d060", "label": "duplicate_charge", "text": "Ordered once, charged three times.", "note": "hard: three not two"}
+{"id": "d061", "label": "duplicate_charge", "text": "The same purchase has hit my account on two separate occasions.", "note": ""}
+{"id": "d062", "label": "duplicate_charge", "text": "Duplicate transaction, order 4417, please refund the second one.", "note": "hard: refund language on a duplicate"}
+{"id": "d063", "label": "duplicate_charge", "text": "I was charged for the deposit twice when I only submitted it once.", "note": ""}
+{"id": "d064", "label": "refund_not_processed", "text": "Seller agreed to refund me two weeks ago and the money still hasn't come through.", "note": ""}
+{"id": "d065", "label": "refund_not_processed", "text": "I returned the item, they confirmed receipt, and I've heard nothing since about my money.", "note": ""}
+{"id": "d066", "label": "refund_not_processed", "text": "Refund was approved on the 5th. It is now the 26th and nothing has landed.", "note": ""}
+{"id": "d067", "label": "refund_not_processed", "text": "They emailed me a refund confirmation but my account balance hasn't changed.", "note": ""}
+{"id": "d068", "label": "refund_not_processed", "text": "The seller keeps saying the refund is processing. It has been processing for a month.", "note": ""}
+{"id": "d069", "label": "refund_not_processed", "text": "Cancelled within the cancellation window, was told I'd be reimbursed, still waiting.", "note": ""}
+{"id": "d070", "label": "refund_not_processed", "text": "Order was cancelled by the seller and they said the money would be returned automatically. It wasn't.", "note": ""}
+{"id": "d071", "label": "refund_not_processed", "text": "I have the refund reference number from them but the funds never reached my card.", "note": ""}
+{"id": "d072", "label": "refund_not_processed", "text": "Returned the wrong-size boots three weeks ago, tracking shows delivered to them, no refund yet.", "note": "hard: originated as not_as_described, now about the payout"}
+{"id": "d073", "label": "refund_not_processed", "text": "Support told me the refund was issued on their side. My bank says nothing has been received.", "note": ""}
+{"id": "d074", "label": "refund_not_processed", "text": "Partial refund was agreed for the damaged parts and none of it has arrived.", "note": ""}
+{"id": "d075", "label": "refund_not_processed", "text": "They accepted the return and promised my money back within five working days. That was in June.", "note": ""}
+{"id": "d076", "label": "refund_not_processed", "text": "Escrow was supposed to release my funds back after the deal fell through and it hasn't.", "note": ""}
+{"id": "d077", "label": "refund_not_processed", "text": "Refund confirmed by the merchant, not received by me.", "note": ""}
+{"id": "d078", "label": "refund_not_processed", "text": "I was told the reimbursement had been sent but there's no sign of it after ten days.", "note": ""}
+{"id": "d079", "label": "other", "text": "I can't log into my account, it keeps saying my email isn't registered.", "note": ""}
+{"id": "d080", "label": "other", "text": "Why was I charged 4.99 for shipping when the listing said free delivery over 50?", "note": "hard: billing complaint that is not a duplicate or unauthorised"}
+{"id": "d081", "label": "other", "text": "How do I change the delivery address on an order I've already placed?", "note": "question, not a dispute"}
+{"id": "d082", "label": "other", "text": "The seller was extremely rude in their messages and I want to report them.", "note": ""}
+{"id": "d083", "label": "other", "text": "Is there a way to leave feedback after the dispute window closes?", "note": ""}
+{"id": "d084", "label": "other", "text": "I was charged in dollars and my bank added a conversion fee I wasn't expecting.", "note": "hard: fee complaint"}
+{"id": "d085", "label": "other", "text": "My account has been suspended and nobody has told me why.", "note": ""}
+{"id": "d086", "label": "other", "text": "The item arrived exactly as described but I've changed my mind and want to return it.", "note": "hard: buyer's remorse, nothing is wrong"}
+{"id": "d087", "label": "other", "text": "Can you tell me when the seller is expected to dispatch? Just checking, it's only been a day.", "note": "hard: reads like non-delivery but nothing is wrong yet"}
+{"id": "d088", "label": "other", "text": "I need a VAT invoice for this purchase for my accountant.", "note": ""}
+{"id": "d089", "label": "other", "text": "Two-factor codes aren't arriving on my phone so I can't complete checkout.", "note": ""}
+{"id": "d090", "label": "other", "text": "The delivery driver left it with a neighbour without asking me first. I do have it though.", "note": "hard: delivery complaint but item was received"}

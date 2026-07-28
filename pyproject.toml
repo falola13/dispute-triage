@@ -1,0 +1,24 @@
+[project]
+name = "dispute-triage"
+version = "0.1.0"
+description = "LLM dispute triage with an evaluation harness that can fail the build"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+bedrock = ["boto3>=1.35"]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["dispute_triage*"]
+
+[tool.setuptools.package-data]
+dispute_triage = ["data/*.jsonl", "prompts/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

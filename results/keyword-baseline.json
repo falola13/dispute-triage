@@ -1,0 +1,577 @@
+{
+  "classifier": "keyword-baseline",
+  "generated_at": "2026-07-28T17:44:43.677569+00:00",
+  "dataset_size": 90,
+  "report": {
+    "total": 90,
+    "correct": 36,
+    "accuracy": 0.4,
+    "unparseable": 0,
+    "errored": 0,
+    "macro_f1": 0.44015382659547425,
+    "per_class": [
+      {
+        "label": "item_not_received",
+        "support": 18,
+        "predicted": 5,
+        "true_positives": 5,
+        "precision": 1.0,
+        "recall": 0.2777777777777778,
+        "f1": 0.4347826086956522
+      },
+      {
+        "label": "not_as_described",
+        "support": 18,
+        "predicted": 6,
+        "true_positives": 5,
+        "precision": 0.8333333333333334,
+        "recall": 0.2777777777777778,
+        "f1": 0.4166666666666667
+      },
+      {
+        "label": "unauthorised",
+        "support": 15,
+        "predicted": 4,
+        "true_positives": 4,
+        "precision": 1.0,
+        "recall": 0.26666666666666666,
+        "f1": 0.4210526315789474
+      },
+      {
+        "label": "duplicate_charge",
+        "support": 12,
+        "predicted": 7,
+        "true_positives": 7,
+        "precision": 1.0,
+        "recall": 0.5833333333333334,
+        "f1": 0.7368421052631579
+      },
+      {
+        "label": "refund_not_processed",
+        "support": 15,
+        "predicted": 4,
+        "true_positives": 3,
+        "precision": 0.75,
+        "recall": 0.2,
+        "f1": 0.31578947368421056
+      },
+      {
+        "label": "other",
+        "support": 12,
+        "predicted": 64,
+        "true_positives": 12,
+        "precision": 0.1875,
+        "recall": 1.0,
+        "f1": 0.3157894736842105
+      }
+    ],
+    "confusion": {
+      "item_not_received": {
+        "item_not_received": 5,
+        "not_as_described": 0,
+        "unauthorised": 0,
+        "duplicate_charge": 0,
+        "refund_not_processed": 1,
+        "other": 12,
+        "unparseable": 0
+      },
+      "not_as_described": {
+        "item_not_received": 0,
+        "not_as_described": 5,
+        "unauthorised": 0,
+        "duplicate_charge": 0,
+        "refund_not_processed": 0,
+        "other": 13,
+        "unparseable": 0
+      },
+      "unauthorised": {
+        "item_not_received": 0,
+        "not_as_described": 0,
+        "unauthorised": 4,
+        "duplicate_charge": 0,
+        "refund_not_processed": 0,
+        "other": 11,
+        "unparseable": 0
+      },
+      "duplicate_charge": {
+        "item_not_received": 0,
+        "not_as_described": 0,
+        "unauthorised": 0,
+        "duplicate_charge": 7,
+        "refund_not_processed": 0,
+        "other": 5,
+        "unparseable": 0
+      },
+      "refund_not_processed": {
+        "item_not_received": 0,
+        "not_as_described": 1,
+        "unauthorised": 0,
+        "duplicate_charge": 0,
+        "refund_not_processed": 3,
+        "other": 11,
+        "unparseable": 0
+      },
+      "other": {
+        "item_not_received": 0,
+        "not_as_described": 0,
+        "unauthorised": 0,
+        "duplicate_charge": 0,
+        "refund_not_processed": 0,
+        "other": 12,
+        "unparseable": 0
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "d001",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d002",
+      "predicted": "item_not_received",
+      "raw": "item_not_received"
+    },
+    {
+      "id": "d003",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d004",
+      "predicted": "refund_not_processed",
+      "raw": "refund_not_processed"
+    },
+    {
+      "id": "d005",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d006",
+      "predicted": "item_not_received",
+      "raw": "item_not_received"
+    },
+    {
+      "id": "d007",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d008",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d009",
+      "predicted": "item_not_received",
+      "raw": "item_not_received"
+    },
+    {
+      "id": "d010",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d011",
+      "predicted": "item_not_received",
+      "raw": "item_not_received"
+    },
+    {
+      "id": "d012",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d013",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d014",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d015",
+      "predicted": "item_not_received",
+      "raw": "item_not_received"
+    },
+    {
+      "id": "d016",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d017",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d018",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d019",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d020",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d021",
+      "predicted": "not_as_described",
+      "raw": "not_as_described"
+    },
+    {
+      "id": "d022",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d023",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d024",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d025",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d026",
+      "predicted": "not_as_described",
+      "raw": "not_as_described"
+    },
+    {
+      "id": "d027",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d028",
+      "predicted": "not_as_described",
+      "raw": "not_as_described"
+    },
+    {
+      "id": "d029",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d030",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d031",
+      "predicted": "not_as_described",
+      "raw": "not_as_described"
+    },
+    {
+      "id": "d032",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d033",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d034",
+      "predicted": "not_as_described",
+      "raw": "not_as_described"
+    },
+    {
+      "id": "d035",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d036",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d037",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d038",
+      "predicted": "unauthorised",
+      "raw": "unauthorised"
+    },
+    {
+      "id": "d039",
+      "predicted": "unauthorised",
+      "raw": "unauthorised"
+    },
+    {
+      "id": "d040",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d041",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d042",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d043",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d044",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d045",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d046",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d047",
+      "predicted": "unauthorised",
+      "raw": "unauthorised"
+    },
+    {
+      "id": "d048",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d049",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d050",
+      "predicted": "unauthorised",
+      "raw": "unauthorised"
+    },
+    {
+      "id": "d051",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d052",
+      "predicted": "duplicate_charge",
+      "raw": "duplicate_charge"
+    },
+    {
+      "id": "d053",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d054",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d055",
+      "predicted": "duplicate_charge",
+      "raw": "duplicate_charge"
+    },
+    {
+      "id": "d056",
+      "predicted": "duplicate_charge",
+      "raw": "duplicate_charge"
+    },
+    {
+      "id": "d057",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d058",
+      "predicted": "duplicate_charge",
+      "raw": "duplicate_charge"
+    },
+    {
+      "id": "d059",
+      "predicted": "duplicate_charge",
+      "raw": "duplicate_charge"
+    },
+    {
+      "id": "d060",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d061",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d062",
+      "predicted": "duplicate_charge",
+      "raw": "duplicate_charge"
+    },
+    {
+      "id": "d063",
+      "predicted": "duplicate_charge",
+      "raw": "duplicate_charge"
+    },
+    {
+      "id": "d064",
+      "predicted": "refund_not_processed",
+      "raw": "refund_not_processed"
+    },
+    {
+      "id": "d065",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d066",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d067",
+      "predicted": "refund_not_processed",
+      "raw": "refund_not_processed"
+    },
+    {
+      "id": "d068",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d069",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d070",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d071",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d072",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d073",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d074",
+      "predicted": "not_as_described",
+      "raw": "not_as_described"
+    },
+    {
+      "id": "d075",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d076",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d077",
+      "predicted": "refund_not_processed",
+      "raw": "refund_not_processed"
+    },
+    {
+      "id": "d078",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d079",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d080",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d081",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d082",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d083",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d084",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d085",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d086",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d087",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d088",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d089",
+      "predicted": "other",
+      "raw": "other"
+    },
+    {
+      "id": "d090",
+      "predicted": "other",
+      "raw": "other"
+    }
+  ]
+}

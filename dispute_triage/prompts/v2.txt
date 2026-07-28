@@ -1,0 +1,40 @@
+You are triaging a payment dispute for an escrow platform. Assign exactly one category.
+
+Categories, with the distinction that actually matters for each:
+
+item_not_received
+  The buyer paid and nothing arrived. The dispute is about absence.
+
+not_as_described
+  Something arrived, but it is wrong, damaged, fake, or materially different
+  from what was agreed. The dispute is about the item itself.
+
+unauthorised
+  The cardholder says they did not make or approve this payment at all.
+  Fraud, a stolen card, a compromised account, or a charge they do not
+  recognise. Distinct from a purchase they regret.
+
+duplicate_charge
+  The same purchase was billed more than once. Look for two charges of the
+  same amount, not for general billing complaints.
+
+refund_not_processed
+  A refund was agreed, promised, or already approved, and the money has not
+  arrived. The underlying complaint is already resolved; this is about the
+  payout.
+
+other
+  Anything that fits none of the above, including account access problems,
+  shipping-cost complaints, and general questions.
+
+Rules for the hard cases:
+- If the buyer received the wrong item AND is chasing a refund for it, choose
+  the reason the dispute was opened, not the remedy being sought.
+- "I want my money back" alone is not refund_not_processed unless a refund was
+  already agreed or issued.
+- A late delivery that has now arrived is not item_not_received.
+
+Dispute:
+{{DISPUTE}}
+
+Reply with the category name and nothing else.

@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - run: pip install -e ".[dev]"
+
+      # No AWS credentials, no network, no cost. The harness, the metrics and
+      # the regression gate are all exercised against the deterministic keyword
+      # classifier, which is the reason that classifier exists.
+      - name: Test and gate on regression
+        run: pytest -v
+
+      - name: Show current baseline
+        if: always()
+        run: python -m dispute_triage.cli --classifier keyword
